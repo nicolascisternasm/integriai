@@ -7,6 +7,7 @@
 - Automatización de procesos: flujos que avanzan solos, integración entre sistemas, documentos y reportes automáticos.
 - Agentes de IA: atención y ventas por WhatsApp con la información real de la empresa, con supervisión humana.
 - Páginas web y tiendas online: tres planes con precio publicado (ver abajo).
+- Posicionamiento SEO y en buscadores con IA: diagnóstico sin costo, SEO técnico, páginas por búsqueda, SEO local, contenido y medición en Search Console, para aparecer en Google y en asistentes como ChatGPT, Gemini o Claude. Sin garantías de posición; precio según propuesta.
 
 ## Páginas web: planes y precios
 Precios "desde", en pesos chilenos más IVA. Para clientes fuera de Chile se cobra en dólares (sin IVA).
@@ -36,6 +37,7 @@ Diagnóstico sin costo, propuesta por escrito con etapas, plazos y precio, desar
 - [Software para constructoras y empresas de instalación](https://integriai.cl/servicios/software-para-constructoras/): cotizaciones, proyectos con costos por obra, compras y equipo en terreno.
 - [Automatización de procesos para pymes](https://integriai.cl/servicios/automatizacion/): ventas, WhatsApp, administración, documentos, reportes e integración de sistemas.
 - [Agentes de IA para empresas](https://integriai.cl/servicios/inteligencia-artificial/): atención y ventas por WhatsApp, asistentes conectados a datos reales, con supervisión.
+- [Posicionamiento SEO y en buscadores con IA](https://integriai.cl/servicios/posicionamiento-seo/): diagnóstico, SEO técnico, páginas por búsqueda, SEO local y visibilidad en asistentes de IA, medido en Search Console.
 - [Diseño de páginas web en Chile: planes y precios](https://integriai.cl/servicios/paginas-web/): comparación de los tres planes, qué incluye cada uno y preguntas frecuentes sobre precios.
 - [Páginas web para restaurantes](https://integriai.cl/servicios/paginas-web/restaurantes/): carta digital, Google Maps, reservas y pedidos online con FlowPedido.
 - [Diseño web en Santiago](https://integriai.cl/diseno-web-santiago/): páginas web para pymes de Santiago, con Google Maps y precios publicados.

@@ -80,7 +80,7 @@ button[aria-expanded=true] .chev{transform:translateY(1px) rotate(-135deg)}
 .burger span{width:18px;height:1.5px;background:var(--ink);transition:transform .2s}
 .burger[aria-expanded=true] span:first-child{transform:translateY(3.25px) rotate(45deg)}
 .burger[aria-expanded=true] span:last-child{transform:translateY(-3.25px) rotate(-45deg)}
-.drop{position:absolute;left:0;right:0;top:calc(100% + 10px);background:var(--card);border-radius:var(--r-lg);box-shadow:0 30px 60px -28px rgba(31,28,29,.35);padding:12px;display:grid;grid-template-columns:repeat(5, minmax(0,1fr));gap:8px}
+.drop{position:absolute;left:0;right:0;top:calc(100% + 10px);background:var(--card);border-radius:var(--r-lg);box-shadow:0 30px 60px -28px rgba(31,28,29,.35);padding:12px;display:grid;grid-template-columns:repeat(3, minmax(0,1fr));gap:8px}
 .drop a{display:flex;flex-direction:column;gap:4px;text-decoration:none;padding:16px;border-radius:var(--r-md);transition:background .2s}
 .drop a:hover{background:var(--acc-50)}
 .drop small{font:500 .6875rem/1 var(--f-mono);color:var(--acc);letter-spacing:.1em}

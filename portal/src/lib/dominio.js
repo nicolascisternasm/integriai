@@ -45,6 +45,7 @@ export const SERVICIOS = [
   { id: 'automatizacion', label: 'Automatización de procesos' },
   { id: 'agentes-ia', label: 'Agente de IA o WhatsApp' },
   { id: 'web', label: 'Web o tienda online' },
+  { id: 'seo', label: 'SEO y buscadores con IA' },
   { id: 'otro', label: 'Otro' },
   { id: 'no-se', label: 'Por definir' },
 ]

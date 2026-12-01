@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import Dash from '../../components/mocks/Dash.astro';
 import Flow from '../../components/mocks/Flow.astro';
 import Wa from '../../components/mocks/Wa.astro';
+import Search from '../../components/mocks/Search.astro';
 import { LINEAS, ESPECIFICOS, PROCESO, type Linea } from '../../data/servicios';
 import { SITE_URL, WA_URL } from '../../site';
 
@@ -17,7 +18,7 @@ const otras = padre ? [padre, ...LINEAS.filter(x => x.slug !== padre.slug)] : LI
 const migas = [{ name: 'Inicio', item: SITE_URL + '/' }, { name: 'Servicios', item: SITE_URL + '/servicios/' }];
 if (padre) migas.push({ name: padre.nav, item: `${SITE_URL}/servicios/${padre.slug}/` });
 migas.push({ name: l.nav, item: url });
-const Mock = { dash: Dash, flow: Flow, wa: Wa, web: Dash }[l.mock];
+const Mock = { dash: Dash, flow: Flow, wa: Wa, web: Dash, search: Search }[l.mock];
 
 const schema = [
   {

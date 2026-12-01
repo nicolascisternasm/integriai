@@ -11,7 +11,7 @@ export type Linea = {
   h1: string; h1em: string;
   definicion: string;          // 1-2 frases que pueden citar Google y los buscadores con IA
   lead: string;
-  mock: 'dash' | 'flow' | 'wa' | 'web';
+  mock: 'dash' | 'flow' | 'wa' | 'web' | 'search';
   servicio: string;            // valor del select del formulario de diagnóstico
   problemas: { antes: string; despues: string }[];
   incluye: { t: string; d: string; href?: string }[];
@@ -166,6 +166,59 @@ export const LINEAS: Linea[] = [
 // Servicios específicos: una página por búsqueda con intención de compra (ver docs/seo-mapa-landings-2026-11.md).
 // Usan la misma plantilla que las líneas, pero no aparecen como línea en /servicios/.
 export const ESPECIFICOS: Linea[] = [
+  {
+    slug: 'posicionamiento-seo',
+    nav: 'Posicionamiento SEO y en IA',
+    eyebrow: 'Visibilidad · Google y buscadores con IA',
+    title: 'Posicionamiento SEO y en buscadores con IA en Chile | IntegriAI',
+    description: 'Posicionamiento SEO para pymes en Chile: que tu empresa aparezca en Google y en asistentes como ChatGPT o Gemini cuando buscan lo que vendes. Diagnóstico sin costo.',
+    keyword: 'posicionamiento seo',
+    h1: 'Posicionamiento SEO', h1em: 'en Google y en la IA.',
+    definicion: 'El posicionamiento SEO es el trabajo de mejorar tu página web para que aparezca en Google cuando alguien busca lo que vendes, sin pagar por cada clic. El posicionamiento en buscadores con IA (también llamado GEO) busca lo mismo en asistentes como ChatGPT, Gemini o Claude: que entiendan qué hace tu empresa y puedan recomendarla. En IntegriAI trabajamos ambos para pymes de Chile, junto con el diseño de la web.',
+    lead: 'Partimos con un diagnóstico sin costo de tu web y de cómo te encuentran hoy. Después corregimos lo técnico, ordenamos el contenido por búsquedas y medimos todo en Search Console.',
+    mock: 'search',
+    servicio: 'seo',
+    problemas: [
+      { antes: 'Si buscan tu servicio y tu comuna en Google, aparece tu competencia y tú no', despues: 'Páginas pensadas para las búsquedas de tus clientes' },
+      { antes: 'Los contactos llegan solo mientras pagas anuncios', despues: 'Un canal que sigue trayendo visitas aunque pauses la publicidad' },
+      { antes: 'Le preguntas a la IA por empresas de tu rubro y no te menciona', despues: 'Información clara y consistente que los asistentes de IA pueden leer y citar' },
+      { antes: 'No sabes si tu web trae clientes o solo está ahí', despues: 'Impresiones, clics y contactos medidos cada mes' },
+    ],
+    incluye: [
+      { t: 'Diagnóstico SEO', d: 'Revisamos cómo te encuentran hoy, qué buscan tus clientes y qué frena a tu web. Sin costo.' },
+      { t: 'SEO técnico', d: 'Velocidad, versión móvil, indexación, sitemap, enlaces rotos y datos estructurados para que Google lea bien tu sitio.' },
+      { t: 'Palabras clave y páginas por búsqueda', d: 'Una página para cada servicio y zona que tus clientes buscan, escrita para personas y no para robots.' },
+      { t: 'SEO local', d: 'Perfil de Empresa de Google, mapas, reseñas y datos de contacto iguales en todas partes.' },
+      { t: 'Posicionamiento en buscadores con IA', d: 'Respuestas claras a las preguntas de tus clientes, datos estructurados, archivo llms.txt y presencia en fuentes que la IA consulta.' },
+      { t: 'Contenido útil', d: 'Guías y preguntas frecuentes que responden lo que tus clientes preguntan antes de comprar.' },
+      { t: 'Medición', d: 'Search Console y Google Analytics configurados, con un informe mensual de impresiones, clics y contactos.' },
+      { t: 'Web nueva si hace falta', d: 'Si tu web actual no se puede mejorar, la rehacemos con el SEO incluido desde el inicio.', href: '/servicios/paginas-web/' },
+    ],
+    ejemplo: {
+      badge: 'Desarrollo propio · en marcha',
+      t: 'integriai.cl, nuestro propio sitio',
+      d: 'Construimos integriai.cl con el mismo método que aplicamos a cada cliente: una página por búsqueda con intención de compra, datos estructurados en cada página y un archivo para buscadores con IA. Es un dominio nuevo, así que sus resultados se están midiendo en Search Console.',
+      puntos: ['Páginas por servicio, rubro y zona', 'Datos estructurados de empresa, servicio y preguntas frecuentes', 'Archivo llms.txt con los servicios y precios publicados', 'Analytics con los formularios y clics en WhatsApp medidos'],
+    },
+    beneficios: [
+      { n: '01', t: 'Clientes que ya te están buscando', d: 'Quien busca tu servicio en Google tiene una necesidad ahora, no está mirando un anuncio por casualidad.' },
+      { n: '02', t: 'Menos dependencia de los anuncios', d: 'El SEO y la publicidad se complementan: los anuncios traen contactos rápido y el SEO construye un canal propio.' },
+      { n: '03', t: 'Decisiones con datos', d: 'Sabes qué búsquedas te traen visitas y cuáles terminan en un contacto.' },
+    ],
+    faq: [
+      { q: '¿Qué es el posicionamiento SEO?', a: 'Es el conjunto de mejoras técnicas y de contenido que ayudan a que tu página web aparezca en los resultados de Google cuando alguien busca lo que vendes, sin pagar por cada clic.' },
+      { q: '¿Qué es el posicionamiento en buscadores con IA?', a: 'Cada vez más personas preguntan a asistentes como ChatGPT, Gemini o Claude qué empresa contratar. El posicionamiento en IA, también llamado GEO, consiste en que tu información sea clara, consistente y fácil de citar, para que esos asistentes entiendan qué haces y puedan mencionarte.' },
+      { q: '¿Pueden garantizar el primer lugar en Google?', a: 'No, y desconfía de quien lo prometa. Nadie controla los resultados de Google ni las respuestas de la IA. Lo que sí podemos hacer es corregir lo que te frena, publicar el contenido que tus clientes buscan y medir el avance cada mes.' },
+      { q: '¿Cuánto demora en dar resultados?', a: 'Depende de la competencia de tu rubro y del estado de tu web. Las búsquedas locales y poco disputadas pueden moverse en semanas; las más competidas suelen tomar varios meses. Por eso conviene combinarlo con anuncios mientras el SEO madura.' },
+      { q: '¿Cuánto cuesta?', a: 'Depende de cuántas páginas y búsquedas haya que trabajar y de si tu web actual sirve como base. Partimos con un diagnóstico sin costo y te enviamos una propuesta por escrito con el plan, los plazos y el precio.' },
+      { q: '¿Sirve si todavía no tengo página web?', a: 'Sí. Podemos partir por el Perfil de Empresa de Google y crear una web con el SEO incluido desde el inicio. Revisa nuestros planes de páginas web con precios publicados.' },
+      { q: '¿Cómo sé si está funcionando?', a: 'Con Google Search Console vemos en qué búsquedas apareces, cuántas veces y cuántos clics recibes; con Google Analytics, cuántas visitas terminan en un formulario o un WhatsApp. Te lo mostramos en un informe mensual.' },
+    ],
+    rel: [
+      { href: '/servicios/paginas-web/', small: 'Páginas web', strong: 'Planes con precios publicados y SEO incluido.' },
+      { href: '/guias/cuanto-cuesta-una-pagina-web-en-chile/', small: 'Guía', strong: '¿Cuánto cuesta una página web en Chile?' },
+    ],
+  },
   {
     slug: 'erp-a-medida',
     padre: 'digital',
